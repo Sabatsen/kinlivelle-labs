@@ -1,0 +1,15 @@
+v24.15.0
+VOYAGER-BENCH-01 seed=20261223 checkpoints=24
+reference=24/24 repeat=true
+duplicate-capture first=capture-replay expected=true
+duplicate-upload first=lost-upload-ack expected=true
+swapped-origin first=reverse-ocr expected=true
+overwrite-raw first=edit-overflow expected=true
+truncate first=edit-overflow expected=true
+duplicate-export first=lost-export-ack expected=true
+mutable-export first=shrink-after-export expected=true
+forget-replay first=stale-edit-replay expected=true
+faults=8/8 self-test=PASS
+VOYAGER-BENCH-01 seed=20261223 checkpoints=24
+candidate=24/24 aborted=false
+failed=none

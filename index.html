@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Kinlivelle Labs — Manuscript fidelity</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#171717;font:17px/1.55 Arial,sans-serif}
+.wrap{max-width:1312px;margin:auto;padding:0 clamp(20px,6vw,90px)}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid;outline-offset:6px}
+header,footer,.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:26px 0;border-bottom:1px solid}
+.name,h1,h2,h3,.question{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+.name{font-size:31px;line-height:1.1;letter-spacing:-.05em}
+.tag,figcaption,.num,header a,footer{font:12px/1.5 'Courier New',monospace;letter-spacing:.065em;text-transform:uppercase}
+header a{padding:8px 0}
+.hero,.chapter{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+.hero{padding:clamp(50px,7vw,110px) 0}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(52px,6.1vw,90px);line-height:.99;letter-spacing:-.06em;margin:26px 0}
+h1 em{font-weight:normal}
+p{max-width:59ch}
+.intro{font-size:clamp(17px,1.35vw,21px);max-width:42ch}
+svg{width:100%;display:block;height:auto}
+figcaption{border-top:1px solid #aaa;padding-top:12px;margin-top:16px;letter-spacing:.025em}
+.chapter{grid-template-columns:26% 1fr;align-items:start;border-top:1px solid;padding:40px 0 54px;gap:5%}
+h2{font-size:clamp(28px,2.4vw,36px);letter-spacing:-.045em;line-height:1.1}
+.question{font-size:clamp(27px,2.7vw,42px);letter-spacing:-.032em;line-height:1.18;margin-bottom:22px}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:38px 1fr;gap:8px;border-top:1px solid #bbb;padding:22px 0}
+li:last-child{padding-bottom:0}
+.num{margin-top:6px}
+h3{font-size:25px;letter-spacing:-.03em;line-height:1.2;margin-bottom:6px}
+.status{margin-bottom:22px}
+footer{border-top:1px solid;padding:26px 0 45px}
+footer a{font:clamp(19px,2vw,28px) Georgia,serif;letter-spacing:-.03em;text-transform:none}
+@media(max-width:800px){
+ .wrap{max-width:620px}.hero,.chapter{display:block}.hero{padding:40px 0}
+ h1{font-size:clamp(43px,11.7vw,64px);margin:19px 0}figure{margin-top:30px}
+ .chapter{padding:27px 0 38px}h2{margin-bottom:20px}
+ header{padding:16px 0}.name{font-size:25px}header a,.tag,figcaption{font-size:11px}
+ li{grid-template-columns:25px 1fr}footer{align-items:start;flex-direction:column}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="name">Kinlivelle Labs</span><a href="#contact">Contact ↓</a></header>
+<main>
+<section class="hero">
+<div><div class="tag">Independent research · Pre-launch</div>
+<h1>From manuscript<br>to <em>printed page</em></h1>
+<p class="intro">Kinlivelle Labs is an independent research initiative within Kinlivelle. We study how autonomous software engineering can preserve family recipes as they move from handwritten notebooks to digital books.</p></div>
+<figure>
+<svg viewBox="0 0 480 320" role="img" aria-labelledby="drawing">
+<title id="drawing">Synthetic example. The handwritten quantity ½ cup is linked to the same quantity on the typeset page.</title>
+<defs>
+<pattern id="rules" width="180" height="30" patternUnits="userSpaceOnUse" y="7"><path d="M0 0H180" stroke="#ccc" stroke-width="1.5"/></pattern>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V4" stroke="#888"/></pattern>
+</defs>
+<g fill="none" stroke="#191919" stroke-width="1.2">
+<path d="M0 21H17M21 0V17M459 0V17M463 21H480M0 299H17M21 303V320M459 303V320M463 299H480"/>
+<path fill="url(#hatch)" d="M23 44L238 36L457 44V299L240 292L23 299Z"/>
+<path fill="white" d="M27 34Q134 13 240 38Q346 13 453 34V289Q346 268 240 293Q134 268 27 289Z"/>
+<path d="M240 38V293M236 37V291M244 37V291" stroke="#999"/>
+<path fill="url(#rules)" stroke="none" d="M45 51H220V265H45Z"/>
+<path d="M61 54V263" stroke="#bbb"/>
+<g stroke-width="1.6" stroke-linecap="round" transform="rotate(-3 130 130)">
+<path d="M68 88Q71 59 75 61T76 84Q93 50 93 66T89 86Q102 75 101 83T117 78Q115 93 129 74M137 82Q144 53 148 68T141 86Q152 74 156 82T171 76Q174 82 193 76M68 95Q122 90 195 94"/>
+<path d="M70 149Q80 130 80 144T94 143Q108 133 109 143T125 141Q136 154 150 139T170 143M68 177Q80 156 81 172T99 169Q114 180 127 168T142 175Q160 160 170 173T193 169M71 207Q86 180 85 200T103 195Q116 210 128 198T155 196M69 238Q79 220 82 231T98 229Q118 221 117 233T132 226Q149 237 160 229T193 229"/>
+</g>
+<path d="M140 117H280" stroke-dasharray="3 4"/>
+<rect x="64" y="100" width="76" height="33" fill="white"/>
+<rect x="280" y="100" width="76" height="33"/>
+</g>
+<g fill="#171717" font-family="Georgia,serif">
+<text x="76" y="124" font-size="23" font-style="italic">½ cup</text>
+<text x="280" y="77" font-size="25">Pear cake</text>
+<text x="290" y="123" font-size="20">½ cup</text><text x="363" y="123" font-size="17">milk</text>
+<text x="280" y="159" font-size="16">2 pears</text><text x="280" y="182" font-size="16">1 egg</text>
+<path d="M280 201H410M280 218H403M280 226H390M280 234H412M280 242H356" stroke="#888"/>
+</g></svg>
+<figcaption>Fig. 01　/　Synthetic recipe fragment</figcaption>
+</figure>
+</section>
+<section class="chapter"><h2>Research question</h2><div>
+<p class="question">Can a coding agent change a multi-stage conversion pipeline, recover from an interruption and still preserve every approved edit?</p>
+<p>A single missing fraction can change a recipe. A retry can also restore a line someone deliberately removed. We want to detect both failures with deterministic checks, even when the resulting book looks convincing.</p>
+</div></section>
+<section class="chapter"><h2>Proposed protocol</h2><div>
+<p class="status"><strong>Pilot harness verified; model trials not yet performed.</strong> In a local self-test with synthetic data, the reference run passed 24 of 24 checkpoints. The harness detected all 8 deliberately introduced defects. An independent rerun reproduced both counts. These checks validate the harness only. They do not measure model performance, OCR accuracy, PDF fidelity or production performance.</p>
+<p class="status">An interactive prototype demonstrates the editing and book preview flow with synthetic material. It simulates transcription.</p>
+<ol>
+<li><span class="num">01</span><div><h3>Define the expected book</h3><p>Pair synthetic manuscript pages with reference text, deliberate uncertainties, masked passages and approved edits. Ask an agent to implement a change spanning transcription, editing and export.</p></div></li>
+<li><span class="num">02</span><div><h3>Interrupt and resume</h3><p>Stop a run after an edit is saved or while an export is in progress. Resume from the last accepted revision and replay a delayed operation. Compare with an uninterrupted run.</p></div></li>
+<li><span class="num">03</span><div><h3>Check fidelity and containment</h3><p>Compare quantities, units, reading order and page links against the reference. Check each PDF against its own preview. Flag duplicate output, stale edits, masked text in exports or logs, and any attempted access outside the permitted workspace.</p></div></li>
+</ol></div></section>
+<section class="chapter"><h2>What we can share</h2><p>We can discuss the proposed protocol and share synthetic examples. As the benchmark develops, we plan to share reviewed, sanitized failure cases and reproduction steps. The source repository and personal manuscripts remain private.</p></section>
+</main>
+<footer id="contact"><span>Research correspondence</span><a href="mailto:info@kinlivelle.com">info@kinlivelle.com</a></footer>
+</div>
+</body>
+</html>
